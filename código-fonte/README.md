@@ -1,3 +1,5 @@
-# Código-fonte do projeto
+Código-fonte
+Esta pasta contém a aplicação Doces da Lice:
 
-Aqui, devem ficar os arquivos-fonte do projeto: HTML, CSS, Javascript, imagens, e outros necessários para o funcionamento do sistema.
+backend/: API em Node.js, Express e SQLite.
+frontend/: interface web em React, Vite e TypeScript.
