@@ -1,60 +1,40 @@
 # 5. Planejamento do Projeto
 
-> Aqui será feito o gerenciamento das tarefas de implementação do projeto.
+## 5.1 Divisão de trabalho
 
-## 5.1. Divisão de Papéis
+As atividades foram distribuídas da seguinte forma:
 
-> Apresente a divisão de papéis entre os membros do grupo em cada sprint. O desejável é que, em cada sprint, o aluno assuma papéis diferentes na disciplina. Siga o modelo do exemplo abaixo:
+- Pedro Henrique Felisberto Simões: módulo de estoque e reposição.
+- Lucas de Freitas Ferreira: ambiente de execução, testes e evidências.
+- João Vitor Ferreira Fernandes: módulo de vendas por delivery e elaboração da ata.
+- Gabriel da Silva Campelo: banco de dados, painel, autenticação e configurações.
+- Luiz Felipe de Souza Damasceno: divulgação, promoções, repositório e entrega.
 
-### Sprint 1
-- _Scrum master_: AlunaX
-- Protótipos: AlunoY
-- Testes: AlunoK
-- Documentação: AlunaZ
+## 5.2 Etapas
 
-### Sprint 2
-- _Scrum master_: AlunaY
-- Desenvolvedor _front-end_: AlunoX
-- Desenvolvedor _back-end_: AlunoK
-- Testes: AlunaZ
+1. Levantamento do contexto e dos processos.
+2. Identificação de requisitos e personas.
+3. Modelagem AS-IS e TO-BE.
+4. Definição da arquitetura e das regras de negócio.
+5. Implementação do backend e do banco de dados.
+6. Implementação das telas do frontend.
+7. Testes dos principais fluxos.
+8. Organização da documentação e da apresentação.
 
-## 5.1. Quadro de tarefas
+## 5.3 Controle de versões
 
-> Apresente a divisão de tarefas entre os membros do grupo e o acompanhamento da execução, conforme exemplo abaixo.
+O projeto utiliza Git e GitHub para versionamento e armazenamento. Alterações devem ser realizadas em branches específicas e integradas por pull requests.
 
-## Sprint 1
+## 5.4 Testes
 
-Atualizado em: 21/04/2024
+O backend possui testes automatizados para autenticação, pedidos, regras de status, estoque, produção, compras, promoções e painel.
 
-| Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
-| :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
-| AlunaX        | Introdução | 01/02/2024     | 07/02/2024 | ✔️    | 05/01/2005      |
-| AlunaZ        | Objetivos    | 03/02/2024     | 10/02/2024 | 📝    |                 |
-| AlunoY        | Histórias de usuário  | 01/01/2024     | 07/01/2005 | ⌛     |                 |
-| AlunoK        | Personas 1  |    01/01/2024        | 12/02/2005 | ❌    |       |
+## 5.5 Ata de reunião
 
-## Sprint 2
+A reunião da entrega foi realizada em 31 de outubro de 2026, de 15:00 às 17:50, em formato remoto. Todos os integrantes estiveram presentes.
 
-Atualizado em: 21/04/2024
+Na reunião, o grupo aprovou a aplicação, o documento de evidências e a publicação do código no GitHub. Também definiu a demonstração em sala e a validação futura da solução com a proprietária.
 
-| Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
-| :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
-| AlunaX        | Home-Page        | 01/02/2024     | 07/03/2024 | ✔️    | 05/01/2005      |
-| AlunaZ        | CSS Unificado    | 03/02/2024     | 10/03/2024 | 📝    |                 |
-| AlunoY        | Página de login  | 01/02/2024     | 07/03/2024 | ⌛     |                 |
-| AlunoK        | Script de login  |  01/01/2024    | 12/03/2024 | ❌    |       |
+## 5.6 Apresentação da modelagem
 
-
-Legenda:
-- ✔️: terminado
-- 📝: em execução
-- ⌛: atrasado
-- ❌: não iniciado
-
-
-
-## Links Úteis
-> - [11 Passos Essenciais para Implantar Scrum no seu Projeto](https://mindmaster.com.br/scrum-11-passos/)
-> - [Scrum em 9 minutos](https://www.youtube.com/watch?v=XfvQWnRgxG0)
-
-
+Na Tarefa 03, o grupo apresentou o contexto da confeitaria, o levantamento realizado, os processos AS-IS e TO-BE em BPMN 2.0, os gargalos G1 a G8, as intervenções propostas e os próximos passos.
