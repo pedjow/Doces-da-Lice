@@ -1,31 +1,34 @@
-## 3. Modelagem dos Processos de Negócio
+# 3. Modelagem dos Processos de Negócio
 
+## 3.1 Processo AS-IS
 
-> **Links Úteis**:
-> - [Modelagem de Processos AS-IS x TO-BE](https://dheka.com.br/modelagem-as-is-to-be/)
-> - [20 Dicas Práticas de Modelagem de Processos](https://dheka.com.br/20-dicas-praticas-de-modelagem-de-processos/)
+No cenário anterior, pedidos podem ser recebidos por WhatsApp, Instagram e aplicativos de entrega, enquanto registros de clientes, produtos, pagamentos e produção podem ficar separados entre conversas e planilhas. Essa fragmentação dificulta conferir os dados, calcular a necessidade de insumos e acompanhar todos os pedidos.
 
-### 3.1. Modelagem da situação atual (Modelagem AS IS)
+## 3.2 Processo TO-BE
 
-_Apresente uma descrição textual de como os sistemas atuais resolvem o problema que se propõe a resolver.  Caso sua proposta seja inovadora e não existam processos claramente definidos, **apresente como as tarefas que o seu sistema pretende implementar são executadas atualmente**, mesmo que não se utilize tecnologia computacional._
+No processo automatizado, o pedido é registrado no sistema, associado ao cliente e ao canal de venda e acompanhado por uma sequência controlada:
 
-Com o tema do projeto definido, escolham alguns processos neste contexto de negócios. Para ilustrar potenciais ganhos com a automatização, imaginem processos manuais, ineficientes e/ou com muitas idas e vindas, gerando, assim, retrabalho.
-Colem aqui os modelos dos processos atuais (modelo AS-IS), elaborados com o apoio da ferramenta baseada em BPMN utilizada na disciplina.
+`AGUARDANDO_PAGAMENTO -> PAGO -> EM_PREPARO -> CONFERIDO -> SAIU_PARA_ENTREGA -> ENTREGUE`
 
-### 3.2. Descrição geral da proposta (Modelagem TO BE)
+Em paralelo, o sistema apresenta saldo e validade de ingredientes, gera necessidades de compra e permite registrar produção e recebimento.
 
-Tendo identificado os gargalos dos modelos AS IS, apresentem uma descrição da proposta de solução, buscando maior eficiência com a introdução da tecnologia. Abordem também os limites dessa solução e o seu alinhamento com as estratégias e objetivos do contexto de negócio escolhido. 
-Colem aqui os modelos da solução proposta (modelo TO BE) elaborados com o apoio da ferramenta baseada em BPMN utilizada na disciplina.
-Cada processo identificado deve ter seu modelo TO-BE específico. Descrevam as oportunidades de melhoria de cada processo da solução proposta.
+## 3.3 Regras de negócio
 
-_Apresente aqui uma descrição da sua proposta abordando seus limites e suas ligações com as estratégias e objetivos do negócio. Apresente aqui as oportunidades de melhorias._
+- Cada pedido deve possuir um cliente, canal e pelo menos um item.
+- A confirmação do pagamento é necessária para iniciar o preparo.
+- A conferência exige checklist completo.
+- A produção só é liberada quando há estoque suficiente.
+- Cancelamentos exigem motivo e são limitados até etapas permitidas.
+- Pedidos finalizados não podem voltar para etapas anteriores.
 
-### 3.3. Modelagem dos processos
+## 3.4 Processo 1: Venda por delivery
 
-[PROCESSO 1 - Nome do Processo](./processos/processo-1-nome-do-processo.md "Detalhamento do Processo 1.")
+O processo inicia com o atendimento pelo WhatsApp, Instagram, iFood ou 99Food. O pedido é associado ao cliente, aos itens e, quando aplicável, à promoção. O pagamento pode ser confirmado manualmente por Pix. Em seguida, o pedido percorre as etapas previstas até a entrega.
 
-[PROCESSO 2 - Nome do Processo](./processos/processo-2-nome-do-processo.md "Detalhamento do Processo 2.")
+As mensagens de atendimento são montadas pelo sistema a partir de modelos configuráveis e abertas no WhatsApp.
 
-[PROCESSO 3 - Nome do Processo](./processos/processo-3-nome-do-processo.md "Detalhamento do Processo 3.")
+## 3.5 Processo 2: Gestão de estoque e reposição
 
-[PROCESSO 4 - Nome do Processo](./processos/processo-4-nome-do-processo.md "Detalhamento do Processo 4.")
+Os ingredientes possuem saldo atual, estoque mínimo e validade mais próxima. Entradas e ajustes alteram o estoque, que é consultado pelo planejamento da produção. Ao liberar uma produção, o sistema confere as fichas técnicas e dá baixa nos ingredientes.
+
+A lista de compras é gerada automaticamente para ingredientes abaixo do mínimo ou ausentes no planejamento. Cotação, compra e recebimento são registrados no fluxo de reposição.
