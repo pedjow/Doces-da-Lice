@@ -1,3 +1,6 @@
-# IDEs
-*.swp
-*.swo
+node_modules
+.env
+dist
+*.db
+backend/data/
+codigo-fonte/backend/data/
