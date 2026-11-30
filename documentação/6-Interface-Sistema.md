@@ -1,36 +1,33 @@
-
 # 6. Interface do Sistema
 
-<span style="color:red">Pré-requisitos: <a href="4-Projeto-Solucao.md"> Projeto da Solução</a></span>
+## 6.1 Telas
 
-_Visão geral da interação do usuário por meio das telas do sistema. Apresente as principais interfaces da plataforma._
+A interface contempla os seguintes módulos:
 
-## 6.1. Tela principal do sistema
+- Login.
+- Painel.
+- Clientes.
+- Cardápio.
+- Pedidos e detalhe do pedido.
+- Novo pedido.
+- Promoções.
+- Estoque.
+- Receitas.
+- Produção.
+- Compras.
+- Configurações.
+- Etiqueta de pedido.
 
-_Descrição da tela principal do sistema._
+## 6.2 Usabilidade
 
-[`Tela principal do sistema`](images/)
+As telas foram organizadas em uma estrutura lateral de navegação. Os formulários apresentam ações diretas, dados agrupados por contexto e mensagens de feedback.
 
+## 6.3 Responsividade
 
-## 6.2. Telas do processo 1
+O frontend utiliza componentes responsivos para possibilitar consulta e operação em diferentes tamanhos de tela.
 
-_Descrição da tela relativa à atividade 1._
+## 6.4 Evidências capturadas
 
-[`Tela da atividade 1`](images/)
+As telas foram validadas em execução local com frontend em `http://localhost:5173` e API em `http://localhost:3000`.
 
-_Descrição da tela relativa à atividade 2._
-
-[`Tela da atividade 2`](images/)
-
-
-## 6.3. Telas do processo 2
-
-_Descrição da tela relativa à atividade 1._
-
-[`Tela da atividade 1`](images/)
-
-_Descrição da tela relativa à atividade 2._
-
-[`Tela da atividade 2`](images/)
-
-
+O documento de evidências inclui login, painel, pedidos, clientes, cardápio, promoções, estoque, receitas, produção, compras, configurações e 12 tabelas ou visões do banco de dados.
