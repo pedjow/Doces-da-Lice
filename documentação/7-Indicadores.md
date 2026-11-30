@@ -1,17 +1,25 @@
-## 7. Indicadores de desempenho
+# 7. Indicadores
 
-_Apresente aqui os principais indicadores de desempenho e algumas metas para o processo. Atenção: as informações necessárias para gerar os indicadores devem estar contempladas no modelo relacional. Defina no mínimo 3 indicadores de desempenho._
+## 7.1 Indicadores operacionais
 
-_Usar o seguinte modelo:_
+O painel apresenta indicadores relacionados a:
 
-| **Indicador** | **Objetivos** | **Descrição** | **Fonte de dados** | **Fórmula de cálculo** |
-| ---           | ---           | ---           | ---             | ---             |
-| Percentual de reclamações | Avaliar quantitativamente as reclamações | Percentual de reclamações em relação ao total de atendimentos | Tabela Reclamações | número total de reclamações / número total de atendimentos |
-| Taxa de requisições atendidas | Melhorar a prestação de serviços medindo a porcentagem de requisições atendidas| Mede a % de requisições atendidas na semana | Tabela Solicitações | (número de requisições atendidas / número total de requisições) * 100 |
-| Taxa de entrega de material | Manter controle sobre os materiais que estão sendo entregues | Mede % de material entregue dentro do mês | Tabela Pedidos | (número de pedidos entregues / número total de pedidos) * 100 |
+- Quantidade de pedidos do dia.
+- Pedidos por status.
+- Pedidos associados a promoções.
+- Ingredientes com estoque baixo.
+- Ingredientes próximos da validade.
+- Necessidades de compra.
 
-_Obs.: todas as informações para gerar os indicadores devem estar no modelo relacional._
+## 7.2 Indicadores de qualidade
 
-### 7.1. Gráficos dos Indicadores de desempenho
+- Percentual de testes automatizados aprovados.
+- Cobertura dos fluxos principais.
+- Ocorrências de transições inválidas de status.
+- Ocorrências de tentativa de produção sem estoque suficiente.
 
-_Apresente aqui os gráficos dos indicadores de desempenho._
+## 7.3 Evidências registradas
+
+Nas evidências da Atividade 4, o painel demonstrou dois ingredientes abaixo do mínimo: coco ralado e creme de leite. Também foi registrado um pedido no valor de R$ 13,50 durante o teste do fluxo.
+
+O banco de dados demonstra os dados utilizados nos testes, inclusive cliente, pedido, item, histórico de status, produtos, ingredientes, receitas, compras e usuário administrador.
